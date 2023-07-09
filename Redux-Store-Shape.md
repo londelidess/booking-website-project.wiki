@@ -27,7 +27,7 @@ store = {
     // When on a single spot, use the spot slice.
     spot: {
       [reviewId]: {
-        reviewData,
+        reviewData[],
         User: {
           userData,
         },
@@ -38,7 +38,7 @@ store = {
     // When on the user's reviews, use the user slice.
     user: {
       [reviewId]: {
-        reviewData,
+        reviewData[],
         User: {
           userData,
         },
