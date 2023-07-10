@@ -2,6 +2,9 @@ Introduction
 
 Welcome to the booking-website-project wiki
 
+My Project is a full-stack web application built with Express API backend, React, and Redux. The application is designed to provide Booking Website. 
+![image-of-home](https://github.com/londelidess/booking-website-project/assets/121207128/63daa558-b68c-4440-aa05-c6999dedd3e8)
+
 Technologies Used
 Frontend: React, Redux
 Backend: Express API
@@ -16,7 +19,6 @@ Start the application: npm start.
 
 Features
 User Authentication
-My Project is a full-stack web application built with Express API backend, React, and Redux. The application is designed to provide Booking Website. 
 Sign up: Users can create a new account using their email address.
 Log in/Log out: Users can log in to access their data and log out when they're done.
 Demo User Login: For those who just want to explore the site, we have a Demo User feature.
@@ -92,4 +94,8 @@ If I were to redo the project, I would increase the use of error-handling middle
 I learned the importance of managing data types in request bodies in backend development and found creating the logic to implement desired functionalities rewarding. Though this project was a great learning experience, the guidance from senior developers remains invaluable. For future projects, I aim to be more independent by breaking them into smaller steps and following a structured workflow. I am also planning to add restrictions to the data types users can input into the API to make it more user-friendly. My advice to other developers would be to understand how to reformat responses before using res.json().
 
 Front-End 
-I had 
+Designing the reducer with an initial state certainly amplified the efficiency of my project. However, visualizing the Redux store shape presented a significant challenge. I often found myself needing to modify it in the middle of production, which in turn required alterations in various file logics to grab store data. This process, albeit inefficient, provided me with valuable experience in managing data types.
+
+Another hurdle was figuring out how to efficiently use multiple thunk actions at the same time in conjunction with backend APIs. In several instances, I had to modify the backend API logic to facilitate simpler and more effective use of thunk actions on the frontend. I realized how pivotal it is to understand and manage data types effectively in full-stack development.
+
+Moving forward, I aim to invest more time in the comprehensive planning of both frontend and backend aspects simultaneously. This will prevent any loss of direction during the production phase and further enhance the efficiency of my projects. It's evident to me now that successful development is largely about managing and connecting data types accurately across the entire stack.
