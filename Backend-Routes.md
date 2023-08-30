@@ -1456,5 +1456,5 @@ Return spots filtered by query parameters.
     ```
 
 
-[def]: ./images/airbnb_dbdiagram.png
+[def]: .images/airbnb_dbdiagram.png
 [def2]:./images/image-of-home.png
