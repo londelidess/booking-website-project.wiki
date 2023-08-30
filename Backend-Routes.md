@@ -1,7 +1,4 @@
-## Database Schema Design
-
-![dataschema][def]
-
+![dataschema](.images/airbnb_dbdiagram.png)
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
