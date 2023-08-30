@@ -1,6 +1,7 @@
 ## Database Schema Design
 
 ![dataschema][def]
+
 ## API Documentation
 
 ## USER AUTHENTICATION/AUTHORIZATION
